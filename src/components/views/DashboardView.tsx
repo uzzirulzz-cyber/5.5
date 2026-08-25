@@ -71,17 +71,17 @@ export const DashboardView: React.FC<DashboardProps> = ({ onNavigate, onOpenInvo
   const { metrics, charts, recentOrders } = data || {};
 
   return (
-    <div className="space-y-6 pb-12">
+    <div className="space-y-4 pb-8">
       {/* Top Header & Range Filters */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#1F1F23] pb-4">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-xl dashboard-panel px-4 py-3">
         <div>
-          <h2 className="text-xl font-bold text-white tracking-tight">Live Operational Telemetry</h2>
-          <p className="text-xs text-[#9CA3AF] mt-0.5">
-            Real-time multi-cluster sales, IPTV infrastructure, and digital fulfillment metrics.
+          <h2 className="text-lg font-bold text-white tracking-tight">Welcome back, PlayBeat Admin! 👋</h2>
+          <p className="text-[11px] text-[#8fa1c0] mt-0.5">
+            Here’s what’s happening with your business today.
           </p>
         </div>
 
-        <div className="flex items-center gap-1.5 rounded-lg border border-[#1F1F23] bg-[#0A0A0C] p-1">
+        <div className="flex items-center gap-1.5 rounded-lg border border-[#24446f] bg-[#071226] p-1">
           {(['today', '7d', '30d', '90d', '1y'] as const).map(range => (
             <button
               key={range}
@@ -101,7 +101,7 @@ export const DashboardView: React.FC<DashboardProps> = ({ onNavigate, onOpenInvo
       {/* Primary KPI Cards Grid matching Elegant Dark Theme */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         {/* Total Sales with Progress Bar */}
-        <div className="bg-[#121216] border border-[#1F1F23] p-4 rounded-xl shadow-sm flex flex-col justify-between">
+          <div className="dashboard-panel p-4 rounded-xl flex flex-col justify-between">
           <div className="flex justify-between items-start mb-2">
             <div className="text-[#6B7280] text-[11px] font-bold uppercase tracking-wider">Total Sales</div>
             <div className="text-[#6B7280] text-xs font-bold">From paid orders</div>
@@ -115,7 +115,7 @@ export const DashboardView: React.FC<DashboardProps> = ({ onNavigate, onOpenInvo
         </div>
 
         {/* Today's Revenue */}
-        <div className="bg-[#121216] border border-[#1F1F23] p-4 rounded-xl shadow-sm flex flex-col justify-between">
+        <div className="dashboard-panel p-4 rounded-xl flex flex-col justify-between">
           <div className="flex justify-between items-start mb-2">
             <div className="text-[#6B7280] text-[11px] font-bold uppercase tracking-wider">Today's Revenue</div>
             <span className="text-blue-500 text-xs font-bold px-1.5 py-0.2 rounded bg-blue-500/10">LIVE</span>
@@ -127,7 +127,7 @@ export const DashboardView: React.FC<DashboardProps> = ({ onNavigate, onOpenInvo
         </div>
 
         {/* Active Subs */}
-        <div className="bg-[#121216] border border-[#1F1F23] p-4 rounded-xl shadow-sm flex flex-col justify-between">
+        <div className="dashboard-panel p-4 rounded-xl flex flex-col justify-between">
           <div className="flex justify-between items-start mb-2">
             <div className="text-[#6B7280] text-[11px] font-bold uppercase tracking-wider">Active Subs</div>
             <div className="text-[#9CA3AF] text-xs font-medium">From database</div>
@@ -145,7 +145,7 @@ export const DashboardView: React.FC<DashboardProps> = ({ onNavigate, onOpenInvo
         </div>
 
         {/* Support Load / Action Items */}
-        <div className="bg-[#121216] border border-[#1F1F23] p-4 rounded-xl shadow-sm flex flex-col justify-between">
+        <div className="dashboard-panel p-4 rounded-xl flex flex-col justify-between">
           <div className="flex justify-between items-start mb-2">
             <div className="text-[#6B7280] text-[11px] font-bold uppercase tracking-wider">Support Load</div>
             <div className="text-[#9CA3AF] text-xs font-bold">Open</div>
@@ -160,7 +160,7 @@ export const DashboardView: React.FC<DashboardProps> = ({ onNavigate, onOpenInvo
       {/* Real Interactive Charts & Product Performance */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         {/* Main Revenue Trajectory Chart */}
-        <div className="lg:col-span-2 rounded-xl border border-[#1F1F23] bg-[#121216] p-5 shadow-sm">
+        <div className="lg:col-span-2 rounded-xl dashboard-panel p-5">
           <div className="flex items-center justify-between pb-4 border-b border-[#1F1F23]">
             <div>
               <h3 className="text-sm font-bold text-white">Revenue & Sales Trajectory</h3>
@@ -196,7 +196,7 @@ export const DashboardView: React.FC<DashboardProps> = ({ onNavigate, onOpenInvo
         </div>
 
         {/* Product Performance */}
-        <div className="rounded-xl border border-[#1F1F23] bg-[#121216] p-5 shadow-sm flex flex-col justify-between">
+        <div className="rounded-xl dashboard-panel p-5 flex flex-col justify-between">
           <div>
             <div className="flex items-center justify-between pb-3 border-b border-[#1F1F23]">
               <h3 className="text-sm font-bold text-white">Product Performance</h3>
@@ -236,7 +236,7 @@ export const DashboardView: React.FC<DashboardProps> = ({ onNavigate, onOpenInvo
       {/* Lower Row: Live Operational Overview Table & Infrastructure / TikTok Leads */}
       <div className="grid grid-cols-12 gap-6">
         {/* Live Operational Overview Table */}
-        <div className="col-span-12 lg:col-span-8 bg-[#121216] border border-[#1F1F23] rounded-xl overflow-hidden flex flex-col">
+        <div className="col-span-12 lg:col-span-8 dashboard-panel rounded-xl overflow-hidden flex flex-col">
           <div className="p-5 border-b border-[#1F1F23] flex items-center justify-between">
             <h3 className="font-bold text-sm text-white">Live Operational Overview</h3>
             <div className="flex gap-4">
@@ -304,7 +304,7 @@ export const DashboardView: React.FC<DashboardProps> = ({ onNavigate, onOpenInvo
         {/* Right Column: Infrastructure Health & TikTok Leads Hub */}
         <div className="col-span-12 lg:col-span-4 space-y-6">
           {/* Infrastructure Health */}
-          <div className="bg-[#121216] border border-[#1F1F23] rounded-xl p-5">
+          <div className="dashboard-panel rounded-xl p-5">
             <div className="flex items-center justify-between mb-4">
               <h3 className="font-bold text-sm text-white">Infrastructure Health</h3>
               <span className="text-[10px] text-blue-400 font-semibold cursor-pointer hover:underline" onClick={() => onNavigate('iptv')}>
@@ -321,7 +321,7 @@ export const DashboardView: React.FC<DashboardProps> = ({ onNavigate, onOpenInvo
           </div>
 
           {/* TikTok Leads Hub Banner */}
-          <div className="bg-gradient-to-br from-[#1E1B4B] to-[#121216] border border-[#1F1F23] rounded-xl p-5 relative overflow-hidden">
+          <div className="bg-gradient-to-br from-[#14265b] to-[#061126] border border-[#285293] rounded-xl p-5 relative overflow-hidden">
             <div className="relative z-10">
               <h3 className="font-bold text-sm mb-1 text-white">TikTok Leads Hub</h3>
               <p className="text-[10px] text-[#9CA3AF] mb-4">Captured leads from connected sources</p>

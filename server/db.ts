@@ -1,5 +1,7 @@
 import fs from 'fs';
 import path from 'path';
+import crypto from 'crypto';
+import 'dotenv/config';
 
 export interface AdminUser {
   id: string;
@@ -10,6 +12,21 @@ export interface AdminUser {
   twoFactorEnabled: boolean;
   status: 'active' | 'suspended';
   lastLogin: string;
+  passwordHash?: string;
+}
+
+export function hashPassword(password: string): string {
+  const salt = crypto.randomBytes(16).toString('hex');
+  const hash = crypto.scryptSync(password, salt, 64).toString('hex');
+  return `scrypt$${salt}$${hash}`;
+}
+
+export function verifyPassword(password: string, storedHash?: string): boolean {
+  if (!storedHash?.startsWith('scrypt$')) return false;
+  const [, salt, expected] = storedHash.split('$');
+  if (!salt || !expected) return false;
+  const actual = crypto.scryptSync(password, salt, 64).toString('hex');
+  return crypto.timingSafeEqual(Buffer.from(actual, 'hex'), Buffer.from(expected, 'hex'));
 }
 
 export interface Session {
@@ -78,6 +95,9 @@ export interface Product {
   isDigital: boolean;
   createdAt: string;
   updatedAt: string;
+  currency?: string;
+  prices?: { USD?: number; PKR?: number; AED?: number; GBP?: number };
+  source?: string;
 }
 
 export interface LicenseKey {
@@ -2350,6 +2370,30 @@ class DatabaseService {
     this.save();
     this.broadcast('NEW_NOTIFICATION', newNotif);
     return newNotif;
+  }
+
+  public provisionAdminFromEnvironment(): AdminUser | undefined {
+    const email = process.env.PLAYBEAT_ADMIN_EMAIL?.trim().toLowerCase();
+    const password = process.env.PLAYBEAT_ADMIN_PASSWORD;
+    if (!email || !password) return undefined;
+
+    let user = this.data.adminUsers.find(candidate => candidate.email.toLowerCase() === email);
+    if (!user) {
+      user = {
+        id: `usr_${Date.now()}`,
+        name: 'PlayBeat Administrator',
+        email,
+        role: 'super_admin',
+        avatar: '',
+        twoFactorEnabled: false,
+        status: 'active',
+        lastLogin: '',
+      };
+      this.data.adminUsers.push(user);
+    }
+    user.passwordHash = hashPassword(password);
+    this.save();
+    return user;
   }
 }
 

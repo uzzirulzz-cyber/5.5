@@ -144,6 +144,9 @@ export interface Product {
   createdAt: string;
   updatedAt: string;
   rating?: number;
+  currency?: string;
+  prices?: { USD?: number; PKR?: number; AED?: number; GBP?: number };
+  source?: string;
 }
 
 export interface LicenseKey {
@@ -545,7 +548,7 @@ export type StorefrontPage =
   | 'deals'
   | 'categories';
 
-export type Currency = 'PKR' | 'USD';
+export type Currency = 'PKR' | 'USD' | 'AED' | 'GBP';
 
 export interface CartItem {
   productId: string;

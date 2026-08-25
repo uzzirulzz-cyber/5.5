@@ -1,0 +1,4789 @@
+{
+  "adminUsers": [
+    {
+      "id": "usr_1787626321153",
+      "name": "PlayBeat Administrator",
+      "email": "admin@playbeat.digital",
+      "role": "super_admin",
+      "avatar": "",
+      "twoFactorEnabled": false,
+      "status": "active",
+      "lastLogin": "",
+      "passwordHash": "scrypt$ff307751f1c8bf19a3108c9fc650f17a$f485a357c0ee05b8731b389f8793d5d478ff2d4afc1bd08585a921daa09b17085359c2f4bea446767a5a51aa67603a3f113a454d989c106d35df7670ada2b843"
+    }
+  ],
+  "sessions": [],
+  "customers": [],
+  "products": [
+    {
+      "id": "prod_import_1",
+      "title": "Adobe Creative Cloud Subscription 1 Month — Private Account (Global)",
+      "slug": "adobe-creative-cloud-subscription-1-month-private-account-global-51",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 51.",
+      "category": "Creative Tools",
+      "brand": "Adobe",
+      "sku": "PB-IMP-0001",
+      "price": 9.28,
+      "costPrice": 9.28,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Adobe Creative Cloud Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "Adobe Creative Cloud Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Adobe_Corporate_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "51"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 9.28,
+        "PKR": 2599.44,
+        "AED": 34.08,
+        "GBP": 7.31
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_2",
+      "title": "Adobe Creative Cloud Subscription 1 Month — Private Account (Global)",
+      "slug": "adobe-creative-cloud-subscription-1-month-private-account-global-52",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 52.",
+      "category": "Creative Tools",
+      "brand": "Adobe",
+      "sku": "PB-IMP-0002",
+      "price": 11.05,
+      "costPrice": 11.05,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Adobe Creative Cloud Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "Adobe Creative Cloud Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Adobe_Corporate_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "52"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 11.05,
+        "PKR": 3095.24,
+        "AED": 40.58,
+        "GBP": 8.7
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_3",
+      "title": "Adobe Creative Cloud Subscription 1 Month — Private Account (Global)",
+      "slug": "adobe-creative-cloud-subscription-1-month-private-account-global-53",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 53.",
+      "category": "Creative Tools",
+      "brand": "Adobe",
+      "sku": "PB-IMP-0003",
+      "price": 75.76,
+      "costPrice": 75.76,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Adobe Creative Cloud Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "Adobe Creative Cloud Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Adobe_Corporate_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "53"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 75.76,
+        "PKR": 21221.29,
+        "AED": 278.22,
+        "GBP": 59.65
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_4",
+      "title": "Adobe subscription 1 month Account",
+      "slug": "adobe-subscription-1-month-account-54",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 54.",
+      "category": "Creative Tools",
+      "brand": "Adobe",
+      "sku": "PB-IMP-0004",
+      "price": 62.3,
+      "costPrice": 62.3,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Adobe subscription 1 month Account",
+      "seoDescription": "Adobe subscription 1 month Account",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Adobe_Corporate_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "54"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 62.3,
+        "PKR": 17450.98,
+        "AED": 228.79,
+        "GBP": 49.06
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_5",
+      "title": "Adobe Creative Cloud Subscription 1 Month — Shared Account (Global)",
+      "slug": "adobe-creative-cloud-subscription-1-month-shared-account-global-55",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 55.",
+      "category": "Creative Tools",
+      "brand": "Adobe",
+      "sku": "PB-IMP-0005",
+      "price": 88.96,
+      "costPrice": 88.96,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Adobe Creative Cloud Subscription 1 Month — Shared Account (Global)",
+      "seoDescription": "Adobe Creative Cloud Subscription 1 Month — Shared Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Adobe_Corporate_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "55"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 88.96,
+        "PKR": 24918.77,
+        "AED": 326.7,
+        "GBP": 70.05
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_6",
+      "title": "Adobe Creative Cloud Subscription 1 Month — Key (Global)",
+      "slug": "adobe-creative-cloud-subscription-1-month-key-global-56",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 56.",
+      "category": "Creative Tools",
+      "brand": "Adobe",
+      "sku": "PB-IMP-0006",
+      "price": 12.86,
+      "costPrice": 12.86,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Adobe Creative Cloud Subscription 1 Month — Key (Global)",
+      "seoDescription": "Adobe Creative Cloud Subscription 1 Month — Key (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Adobe_Corporate_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "56"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 12.86,
+        "PKR": 3602.24,
+        "AED": 47.23,
+        "GBP": 10.13
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_7",
+      "title": "Adobe Express Premium 1 Month Subscription — Private Account (Global)",
+      "slug": "adobe-express-premium-1-month-subscription-private-account-global-57",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 57.",
+      "category": "Creative Tools",
+      "brand": "Adobe",
+      "sku": "PB-IMP-0007",
+      "price": 22.28,
+      "costPrice": 22.28,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Adobe Express Premium 1 Month Subscription — Private Account (Global)",
+      "seoDescription": "Adobe Express Premium 1 Month Subscription — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Adobe_Corporate_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "57"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 22.28,
+        "PKR": 6240.9,
+        "AED": 81.82,
+        "GBP": 17.54
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_8",
+      "title": "5Glive IPTV Premium Subscription 1 Month — Private Account (Global)",
+      "slug": "5glive-iptv-premium-subscription-1-month-private-account-global-1",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 1.",
+      "category": "IPTV Streams",
+      "brand": "5Glive",
+      "sku": "PB-IMP-0008",
+      "price": 1.95,
+      "costPrice": 1.95,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "5Glive IPTV Premium Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "5Glive IPTV Premium Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Television_icon.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "1"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 1.95,
+        "PKR": 546.22,
+        "AED": 7.16,
+        "GBP": 1.54
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_9",
+      "title": "5Glive IPTV Premium Subscription 1 Month — Private Account (Global)",
+      "slug": "5glive-iptv-premium-subscription-1-month-private-account-global-2",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 2.",
+      "category": "IPTV Streams",
+      "brand": "5Glive",
+      "sku": "PB-IMP-0009",
+      "price": 2.59,
+      "costPrice": 2.59,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "5Glive IPTV Premium Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "5Glive IPTV Premium Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Television_icon.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "2"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 2.59,
+        "PKR": 725.49,
+        "AED": 9.51,
+        "GBP": 2.04
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_10",
+      "title": "5Glive IPTV Premium Subscription 1 Month — Private Account (Global)",
+      "slug": "5glive-iptv-premium-subscription-1-month-private-account-global-3",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 3.",
+      "category": "IPTV Streams",
+      "brand": "5Glive",
+      "sku": "PB-IMP-0010",
+      "price": 2.6,
+      "costPrice": 2.6,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "5Glive IPTV Premium Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "5Glive IPTV Premium Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Television_icon.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "3"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 2.6,
+        "PKR": 728.29,
+        "AED": 9.55,
+        "GBP": 2.05
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_11",
+      "title": "5Glive IPTV Premium Subscription 1 Month — Private Account (Global)",
+      "slug": "5glive-iptv-premium-subscription-1-month-private-account-global-4",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 4.",
+      "category": "IPTV Streams",
+      "brand": "5Glive",
+      "sku": "PB-IMP-0011",
+      "price": 2.99,
+      "costPrice": 2.99,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "5Glive IPTV Premium Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "5Glive IPTV Premium Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Television_icon.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "4"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 2.99,
+        "PKR": 837.54,
+        "AED": 10.98,
+        "GBP": 2.35
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_12",
+      "title": "5Glive IPTV Premium Subscription 1 Month — Private Account (Global)",
+      "slug": "5glive-iptv-premium-subscription-1-month-private-account-global-5",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 5.",
+      "category": "IPTV Streams",
+      "brand": "5Glive",
+      "sku": "PB-IMP-0012",
+      "price": 3.19,
+      "costPrice": 3.19,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "5Glive IPTV Premium Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "5Glive IPTV Premium Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Television_icon.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "5"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 3.19,
+        "PKR": 893.56,
+        "AED": 11.72,
+        "GBP": 2.51
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_13",
+      "title": "5Glive IPTV Premium Subscription 6 Months — Private Account (Global)",
+      "slug": "5glive-iptv-premium-subscription-6-months-private-account-global-6",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 6.",
+      "category": "IPTV Streams",
+      "brand": "5Glive",
+      "sku": "PB-IMP-0013",
+      "price": 12.99,
+      "costPrice": 12.99,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "5Glive IPTV Premium Subscription 6 Months — Private Account (Global)",
+      "seoDescription": "5Glive IPTV Premium Subscription 6 Months — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Television_icon.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "6"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 12.99,
+        "PKR": 3638.66,
+        "AED": 47.7,
+        "GBP": 10.23
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_14",
+      "title": "5Glive IPTV Premium Subscription 6 Months — Private Account (Global)",
+      "slug": "5glive-iptv-premium-subscription-6-months-private-account-global-7",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 7.",
+      "category": "IPTV Streams",
+      "brand": "5Glive",
+      "sku": "PB-IMP-0014",
+      "price": 14.39,
+      "costPrice": 14.39,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "5Glive IPTV Premium Subscription 6 Months — Private Account (Global)",
+      "seoDescription": "5Glive IPTV Premium Subscription 6 Months — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Television_icon.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "7"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 14.39,
+        "PKR": 4030.81,
+        "AED": 52.85,
+        "GBP": 11.33
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_15",
+      "title": "5Glive IPTV Premium Subscription 12 Months — Private Account (Global)",
+      "slug": "5glive-iptv-premium-subscription-12-months-private-account-global-8",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 8.",
+      "category": "IPTV Streams",
+      "brand": "5Glive",
+      "sku": "PB-IMP-0015",
+      "price": 24.57,
+      "costPrice": 24.57,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "5Glive IPTV Premium Subscription 12 Months — Private Account (Global)",
+      "seoDescription": "5Glive IPTV Premium Subscription 12 Months — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Television_icon.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "8"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 24.57,
+        "PKR": 6882.35,
+        "AED": 90.23,
+        "GBP": 19.35
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_16",
+      "title": "NFLX 4K UHD Premium Shared 1 Month Account",
+      "slug": "nflx-4k-uhd-premium-shared-1-month-account-1",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 1.",
+      "category": "Accounts",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0016",
+      "price": 0.98,
+      "costPrice": 0.98,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "NFLX 4K UHD Premium Shared 1 Month Account",
+      "seoDescription": "NFLX 4K UHD Premium Shared 1 Month Account",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "1"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 0.98,
+        "PKR": 274.51,
+        "AED": 3.6,
+        "GBP": 0.77
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_17",
+      "title": "NFLX 4K UHD Premium Shared 1 Month Account",
+      "slug": "nflx-4k-uhd-premium-shared-1-month-account-2",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 2.",
+      "category": "Accounts",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0017",
+      "price": 1.3,
+      "costPrice": 1.3,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "NFLX 4K UHD Premium Shared 1 Month Account",
+      "seoDescription": "NFLX 4K UHD Premium Shared 1 Month Account",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "2"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 1.3,
+        "PKR": 364.15,
+        "AED": 4.77,
+        "GBP": 1.02
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_18",
+      "title": "NFLX 4K UHD Premium Shared 1 Month Account",
+      "slug": "nflx-4k-uhd-premium-shared-1-month-account-3",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 3.",
+      "category": "Accounts",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0018",
+      "price": 1.95,
+      "costPrice": 1.95,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "NFLX 4K UHD Premium Shared 1 Month Account",
+      "seoDescription": "NFLX 4K UHD Premium Shared 1 Month Account",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "3"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 1.95,
+        "PKR": 546.22,
+        "AED": 7.16,
+        "GBP": 1.54
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_19",
+      "title": "NFLX 4K UHD Premium Personal 1 Month Account",
+      "slug": "nflx-4k-uhd-premium-personal-1-month-account-4",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 4.",
+      "category": "Accounts",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0019",
+      "price": 3.9,
+      "costPrice": 3.9,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "NFLX 4K UHD Premium Personal 1 Month Account",
+      "seoDescription": "NFLX 4K UHD Premium Personal 1 Month Account",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "4"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 3.9,
+        "PKR": 1092.44,
+        "AED": 14.32,
+        "GBP": 3.07
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_20",
+      "title": "NFLX Gift Card USD 15 (US)",
+      "slug": "nflx-gift-card-usd-15-us-15",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 15.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0020",
+      "price": 19.5,
+      "costPrice": 19.5,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "NFLX Gift Card USD 15 (US)",
+      "seoDescription": "NFLX Gift Card USD 15 (US)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "15"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 19.5,
+        "PKR": 5462.18,
+        "AED": 71.61,
+        "GBP": 15.35
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_21",
+      "title": "NFLX Gift Card USD 20 (US)",
+      "slug": "nflx-gift-card-usd-20-us-16",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 16.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0021",
+      "price": 26,
+      "costPrice": 26,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "NFLX Gift Card USD 20 (US)",
+      "seoDescription": "NFLX Gift Card USD 20 (US)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "16"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 26,
+        "PKR": 7282.91,
+        "AED": 95.48,
+        "GBP": 20.47
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_22",
+      "title": "NFLX Gift Card USD 25 (US)",
+      "slug": "nflx-gift-card-usd-25-us-17",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 17.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0022",
+      "price": 32.5,
+      "costPrice": 32.5,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "NFLX Gift Card USD 25 (US)",
+      "seoDescription": "NFLX Gift Card USD 25 (US)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "17"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 32.5,
+        "PKR": 9103.64,
+        "AED": 119.35,
+        "GBP": 25.59
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_23",
+      "title": "NFLX Gift Card USD 30 (US)",
+      "slug": "nflx-gift-card-usd-30-us-18",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 18.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0023",
+      "price": 39,
+      "costPrice": 39,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "NFLX Gift Card USD 30 (US)",
+      "seoDescription": "NFLX Gift Card USD 30 (US)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "18"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 39,
+        "PKR": 10924.37,
+        "AED": 143.22,
+        "GBP": 30.71
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_24",
+      "title": "NFLX Gift Card USD 50 (US)",
+      "slug": "nflx-gift-card-usd-50-us-19",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 19.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0024",
+      "price": 65,
+      "costPrice": 65,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "NFLX Gift Card USD 50 (US)",
+      "seoDescription": "NFLX Gift Card USD 50 (US)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "19"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 65,
+        "PKR": 18207.28,
+        "AED": 238.71,
+        "GBP": 51.18
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_25",
+      "title": "NFLX Gift Card USD 60 (US)",
+      "slug": "nflx-gift-card-usd-60-us-20",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 20.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0025",
+      "price": 78,
+      "costPrice": 78,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "NFLX Gift Card USD 60 (US)",
+      "seoDescription": "NFLX Gift Card USD 60 (US)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "20"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 78,
+        "PKR": 21848.74,
+        "AED": 286.45,
+        "GBP": 61.42
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_26",
+      "title": "NFLX Gift Card USD 100 (US)",
+      "slug": "nflx-gift-card-usd-100-us-21",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 21.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0026",
+      "price": 130,
+      "costPrice": 130,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "NFLX Gift Card USD 100 (US)",
+      "seoDescription": "NFLX Gift Card USD 100 (US)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "21"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 130,
+        "PKR": 36414.57,
+        "AED": 477.41,
+        "GBP": 102.36
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_27",
+      "title": "NFLX Gift Card EUR 25 (EU)",
+      "slug": "nflx-gift-card-eur-25-eu-22",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 22.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0027",
+      "price": 35.43,
+      "costPrice": 35.43,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "EUR"
+      ],
+      "seoTitle": "NFLX Gift Card EUR 25 (EU)",
+      "seoDescription": "NFLX Gift Card EUR 25 (EU)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "EUR"
+        },
+        {
+          "key": "Source row",
+          "value": "22"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 35.43,
+        "PKR": 9924.37,
+        "AED": 130.11,
+        "GBP": 27.9
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_28",
+      "title": "NFLX Gift Card EUR 30 (EU)",
+      "slug": "nflx-gift-card-eur-30-eu-23",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 23.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0028",
+      "price": 42.51,
+      "costPrice": 42.51,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "EUR"
+      ],
+      "seoTitle": "NFLX Gift Card EUR 30 (EU)",
+      "seoDescription": "NFLX Gift Card EUR 30 (EU)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "EUR"
+        },
+        {
+          "key": "Source row",
+          "value": "23"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 42.51,
+        "PKR": 11907.56,
+        "AED": 156.11,
+        "GBP": 33.47
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_29",
+      "title": "NFLX Gift Card EUR 35 (EU)",
+      "slug": "nflx-gift-card-eur-35-eu-24",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 24.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0029",
+      "price": 49.6,
+      "costPrice": 49.6,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "EUR"
+      ],
+      "seoTitle": "NFLX Gift Card EUR 35 (EU)",
+      "seoDescription": "NFLX Gift Card EUR 35 (EU)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "EUR"
+        },
+        {
+          "key": "Source row",
+          "value": "24"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 49.6,
+        "PKR": 13893.56,
+        "AED": 182.15,
+        "GBP": 39.06
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_30",
+      "title": "NFLX Gift Card EUR 40 (EU)",
+      "slug": "nflx-gift-card-eur-40-eu-25",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 25.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0030",
+      "price": 56.68,
+      "costPrice": 56.68,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "EUR"
+      ],
+      "seoTitle": "NFLX Gift Card EUR 40 (EU)",
+      "seoDescription": "NFLX Gift Card EUR 40 (EU)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "EUR"
+        },
+        {
+          "key": "Source row",
+          "value": "25"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 56.68,
+        "PKR": 15876.75,
+        "AED": 208.15,
+        "GBP": 44.63
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_31",
+      "title": "NFLX Gift Card EUR 45 (EU)",
+      "slug": "nflx-gift-card-eur-45-eu-26",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 26.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0031",
+      "price": 63.77,
+      "costPrice": 63.77,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "EUR"
+      ],
+      "seoTitle": "NFLX Gift Card EUR 45 (EU)",
+      "seoDescription": "NFLX Gift Card EUR 45 (EU)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "EUR"
+        },
+        {
+          "key": "Source row",
+          "value": "26"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 63.77,
+        "PKR": 17862.75,
+        "AED": 234.19,
+        "GBP": 50.21
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_32",
+      "title": "NFLX Gift Card EUR 50 (EU)",
+      "slug": "nflx-gift-card-eur-50-eu-27",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 27.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0032",
+      "price": 70.85,
+      "costPrice": 70.85,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "EUR"
+      ],
+      "seoTitle": "NFLX Gift Card EUR 50 (EU)",
+      "seoDescription": "NFLX Gift Card EUR 50 (EU)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "EUR"
+        },
+        {
+          "key": "Source row",
+          "value": "27"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 70.85,
+        "PKR": 19845.94,
+        "AED": 260.19,
+        "GBP": 55.79
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_33",
+      "title": "NFLX Gift Card EUR 75 (EU)",
+      "slug": "nflx-gift-card-eur-75-eu-28",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 28.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0033",
+      "price": 106.28,
+      "costPrice": 106.28,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "EUR"
+      ],
+      "seoTitle": "NFLX Gift Card EUR 75 (EU)",
+      "seoDescription": "NFLX Gift Card EUR 75 (EU)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "EUR"
+        },
+        {
+          "key": "Source row",
+          "value": "28"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 106.28,
+        "PKR": 29770.31,
+        "AED": 390.3,
+        "GBP": 83.69
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_34",
+      "title": "NFLX Gift Card EUR 100 (EU)",
+      "slug": "nflx-gift-card-eur-100-eu-29",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 29.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0034",
+      "price": 141.7,
+      "costPrice": 141.7,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "EUR"
+      ],
+      "seoTitle": "NFLX Gift Card EUR 100 (EU)",
+      "seoDescription": "NFLX Gift Card EUR 100 (EU)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "EUR"
+        },
+        {
+          "key": "Source row",
+          "value": "29"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 141.7,
+        "PKR": 39691.88,
+        "AED": 520.38,
+        "GBP": 111.57
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_35",
+      "title": "NFLX Gift Card EUR 25 (FR)",
+      "slug": "nflx-gift-card-eur-25-fr-30",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 30.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0035",
+      "price": 35.43,
+      "costPrice": 35.43,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "EUR"
+      ],
+      "seoTitle": "NFLX Gift Card EUR 25 (FR)",
+      "seoDescription": "NFLX Gift Card EUR 25 (FR)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "EUR"
+        },
+        {
+          "key": "Source row",
+          "value": "30"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 35.43,
+        "PKR": 9924.37,
+        "AED": 130.11,
+        "GBP": 27.9
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_36",
+      "title": "NFLX Gift Card EUR 25 (PT)",
+      "slug": "nflx-gift-card-eur-25-pt-31",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 31.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0036",
+      "price": 35.43,
+      "costPrice": 35.43,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "EUR"
+      ],
+      "seoTitle": "NFLX Gift Card EUR 25 (PT)",
+      "seoDescription": "NFLX Gift Card EUR 25 (PT)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "EUR"
+        },
+        {
+          "key": "Source row",
+          "value": "31"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 35.43,
+        "PKR": 9924.37,
+        "AED": 130.11,
+        "GBP": 27.9
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_37",
+      "title": "NFLX Gift Card EUR 50 (DE)",
+      "slug": "nflx-gift-card-eur-50-de-32",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 32.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0037",
+      "price": 70.85,
+      "costPrice": 70.85,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "EUR"
+      ],
+      "seoTitle": "NFLX Gift Card EUR 50 (DE)",
+      "seoDescription": "NFLX Gift Card EUR 50 (DE)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "EUR"
+        },
+        {
+          "key": "Source row",
+          "value": "32"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 70.85,
+        "PKR": 19845.94,
+        "AED": 260.19,
+        "GBP": 55.79
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_38",
+      "title": "NFLX Gift Card GBP 25 (UK)",
+      "slug": "nflx-gift-card-gbp-25-uk-33",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 33.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0038",
+      "price": 41.28,
+      "costPrice": 41.28,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "GBP"
+      ],
+      "seoTitle": "NFLX Gift Card GBP 25 (UK)",
+      "seoDescription": "NFLX Gift Card GBP 25 (UK)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "GBP"
+        },
+        {
+          "key": "Source row",
+          "value": "33"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 41.28,
+        "PKR": 11563.03,
+        "AED": 151.6,
+        "GBP": 32.5
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_39",
+      "title": "NFLX Gift Card TRY 750 (TR)",
+      "slug": "nflx-gift-card-try-750-tr-34",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 34.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0039",
+      "price": 29.74,
+      "costPrice": 29.74,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "TRY"
+      ],
+      "seoTitle": "NFLX Gift Card TRY 750 (TR)",
+      "seoDescription": "NFLX Gift Card TRY 750 (TR)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "TRY"
+        },
+        {
+          "key": "Source row",
+          "value": "34"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 29.74,
+        "PKR": 8330.53,
+        "AED": 109.22,
+        "GBP": 23.42
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_40",
+      "title": "NFLX Gift Card JPY 5,000 (JP)",
+      "slug": "nflx-gift-card-jpy-5-000-jp-35",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 35.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0040",
+      "price": 44.2,
+      "costPrice": 44.2,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "JPY"
+      ],
+      "seoTitle": "NFLX Gift Card JPY 5,000 (JP)",
+      "seoDescription": "NFLX Gift Card JPY 5,000 (JP)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "JPY"
+        },
+        {
+          "key": "Source row",
+          "value": "35"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 44.2,
+        "PKR": 12380.95,
+        "AED": 162.32,
+        "GBP": 34.8
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_41",
+      "title": "NFLX Gift Card AUD 30 (AU)",
+      "slug": "nflx-gift-card-aud-30-au-36",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 36.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0041",
+      "price": 25.35,
+      "costPrice": 25.35,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "AUD"
+      ],
+      "seoTitle": "NFLX Gift Card AUD 30 (AU)",
+      "seoDescription": "NFLX Gift Card AUD 30 (AU)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "AUD"
+        },
+        {
+          "key": "Source row",
+          "value": "36"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 25.35,
+        "PKR": 7100.84,
+        "AED": 93.1,
+        "GBP": 19.96
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_42",
+      "title": "NFLX Gift Card AUD 50 (AU)",
+      "slug": "nflx-gift-card-aud-50-au-37",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 37.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0042",
+      "price": 42.25,
+      "costPrice": 42.25,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "AUD"
+      ],
+      "seoTitle": "NFLX Gift Card AUD 50 (AU)",
+      "seoDescription": "NFLX Gift Card AUD 50 (AU)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "AUD"
+        },
+        {
+          "key": "Source row",
+          "value": "37"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 42.25,
+        "PKR": 11834.73,
+        "AED": 155.16,
+        "GBP": 33.27
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_43",
+      "title": "NFLX Gift Card BRL 35 (BR)",
+      "slug": "nflx-gift-card-brl-35-br-38",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 38.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0043",
+      "price": 8.19,
+      "costPrice": 8.19,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "BRL"
+      ],
+      "seoTitle": "NFLX Gift Card BRL 35 (BR)",
+      "seoDescription": "NFLX Gift Card BRL 35 (BR)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "BRL"
+        },
+        {
+          "key": "Source row",
+          "value": "38"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 8.19,
+        "PKR": 2294.12,
+        "AED": 30.08,
+        "GBP": 6.45
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_44",
+      "title": "NFLX Gift Card BRL 50 (BR)",
+      "slug": "nflx-gift-card-brl-50-br-39",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 39.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0044",
+      "price": 11.7,
+      "costPrice": 11.7,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "BRL"
+      ],
+      "seoTitle": "NFLX Gift Card BRL 50 (BR)",
+      "seoDescription": "NFLX Gift Card BRL 50 (BR)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "BRL"
+        },
+        {
+          "key": "Source row",
+          "value": "39"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 11.7,
+        "PKR": 3277.31,
+        "AED": 42.97,
+        "GBP": 9.21
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_45",
+      "title": "NFLX Gift Card BRL 60 (BR)",
+      "slug": "nflx-gift-card-brl-60-br-40",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 40.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0045",
+      "price": 14.04,
+      "costPrice": 14.04,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "BRL"
+      ],
+      "seoTitle": "NFLX Gift Card BRL 60 (BR)",
+      "seoDescription": "NFLX Gift Card BRL 60 (BR)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "BRL"
+        },
+        {
+          "key": "Source row",
+          "value": "40"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 14.04,
+        "PKR": 3932.77,
+        "AED": 51.56,
+        "GBP": 11.06
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_46",
+      "title": "NFLX Gift Card BRL 70 (BR)",
+      "slug": "nflx-gift-card-brl-70-br-41",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 41.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0046",
+      "price": 16.38,
+      "costPrice": 16.38,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "BRL"
+      ],
+      "seoTitle": "NFLX Gift Card BRL 70 (BR)",
+      "seoDescription": "NFLX Gift Card BRL 70 (BR)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "BRL"
+        },
+        {
+          "key": "Source row",
+          "value": "41"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 16.38,
+        "PKR": 4588.24,
+        "AED": 60.15,
+        "GBP": 12.9
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_47",
+      "title": "NFLX Gift Card BRL 75 (BR)",
+      "slug": "nflx-gift-card-brl-75-br-42",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 42.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0047",
+      "price": 17.55,
+      "costPrice": 17.55,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "BRL"
+      ],
+      "seoTitle": "NFLX Gift Card BRL 75 (BR)",
+      "seoDescription": "NFLX Gift Card BRL 75 (BR)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "BRL"
+        },
+        {
+          "key": "Source row",
+          "value": "42"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 17.55,
+        "PKR": 4915.97,
+        "AED": 64.45,
+        "GBP": 13.82
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_48",
+      "title": "NFLX Gift Card BRL 100 (BR)",
+      "slug": "nflx-gift-card-brl-100-br-43",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 43.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0048",
+      "price": 23.4,
+      "costPrice": 23.4,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "BRL"
+      ],
+      "seoTitle": "NFLX Gift Card BRL 100 (BR)",
+      "seoDescription": "NFLX Gift Card BRL 100 (BR)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "BRL"
+        },
+        {
+          "key": "Source row",
+          "value": "43"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 23.4,
+        "PKR": 6554.62,
+        "AED": 85.93,
+        "GBP": 18.43
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_49",
+      "title": "NFLX Gift Card BRL 200 (BR)",
+      "slug": "nflx-gift-card-brl-200-br-44",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 44.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0049",
+      "price": 46.8,
+      "costPrice": 46.8,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "BRL"
+      ],
+      "seoTitle": "NFLX Gift Card BRL 200 (BR)",
+      "seoDescription": "NFLX Gift Card BRL 200 (BR)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "BRL"
+        },
+        {
+          "key": "Source row",
+          "value": "44"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 46.8,
+        "PKR": 13109.24,
+        "AED": 171.87,
+        "GBP": 36.85
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_50",
+      "title": "NFLX Gift Card COP 20,000 (CO)",
+      "slug": "nflx-gift-card-cop-20-000-co-45",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 45.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0050",
+      "price": 6.5,
+      "costPrice": 6.5,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "COP"
+      ],
+      "seoTitle": "NFLX Gift Card COP 20,000 (CO)",
+      "seoDescription": "NFLX Gift Card COP 20,000 (CO)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "COP"
+        },
+        {
+          "key": "Source row",
+          "value": "45"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 6.5,
+        "PKR": 1820.73,
+        "AED": 23.87,
+        "GBP": 5.12
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_51",
+      "title": "NFLX Gift Card COP 30,000 (CO)",
+      "slug": "nflx-gift-card-cop-30-000-co-46",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 46.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0051",
+      "price": 9.75,
+      "costPrice": 9.75,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "COP"
+      ],
+      "seoTitle": "NFLX Gift Card COP 30,000 (CO)",
+      "seoDescription": "NFLX Gift Card COP 30,000 (CO)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "COP"
+        },
+        {
+          "key": "Source row",
+          "value": "46"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 9.75,
+        "PKR": 2731.09,
+        "AED": 35.81,
+        "GBP": 7.68
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_52",
+      "title": "NFLX Gift Card COP 35,000 (CO)",
+      "slug": "nflx-gift-card-cop-35-000-co-47",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 47.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0052",
+      "price": 11.38,
+      "costPrice": 11.38,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "COP"
+      ],
+      "seoTitle": "NFLX Gift Card COP 35,000 (CO)",
+      "seoDescription": "NFLX Gift Card COP 35,000 (CO)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "COP"
+        },
+        {
+          "key": "Source row",
+          "value": "47"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 11.38,
+        "PKR": 3187.68,
+        "AED": 41.79,
+        "GBP": 8.96
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_53",
+      "title": "NFLX Gift Card COP 40,000 (CO)",
+      "slug": "nflx-gift-card-cop-40-000-co-48",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 48.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0053",
+      "price": 13,
+      "costPrice": 13,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "COP"
+      ],
+      "seoTitle": "NFLX Gift Card COP 40,000 (CO)",
+      "seoDescription": "NFLX Gift Card COP 40,000 (CO)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "COP"
+        },
+        {
+          "key": "Source row",
+          "value": "48"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 13,
+        "PKR": 3641.46,
+        "AED": 47.74,
+        "GBP": 10.24
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_54",
+      "title": "NFLX Gift Card COP 50,000 (CO)",
+      "slug": "nflx-gift-card-cop-50-000-co-49",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 49.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0054",
+      "price": 16.25,
+      "costPrice": 16.25,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "COP"
+      ],
+      "seoTitle": "NFLX Gift Card COP 50,000 (CO)",
+      "seoDescription": "NFLX Gift Card COP 50,000 (CO)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "COP"
+        },
+        {
+          "key": "Source row",
+          "value": "49"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 16.25,
+        "PKR": 4551.82,
+        "AED": 59.68,
+        "GBP": 12.8
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_55",
+      "title": "NFLX Gift Card MXN 500 (MX)",
+      "slug": "nflx-gift-card-mxn-500-mx-50",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 50.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0055",
+      "price": 37.7,
+      "costPrice": 37.7,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "MXN"
+      ],
+      "seoTitle": "NFLX Gift Card MXN 500 (MX)",
+      "seoDescription": "NFLX Gift Card MXN 500 (MX)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "MXN"
+        },
+        {
+          "key": "Source row",
+          "value": "50"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 37.7,
+        "PKR": 10560.22,
+        "AED": 138.45,
+        "GBP": 29.69
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_56",
+      "title": "NFLX Gift Card MXN 750 (MX)",
+      "slug": "nflx-gift-card-mxn-750-mx-51",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 51.",
+      "category": "Gift Cards",
+      "brand": "NFLX",
+      "sku": "PB-IMP-0056",
+      "price": 56.55,
+      "costPrice": 56.55,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "MXN"
+      ],
+      "seoTitle": "NFLX Gift Card MXN 750 (MX)",
+      "seoDescription": "NFLX Gift Card MXN 750 (MX)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "MXN"
+        },
+        {
+          "key": "Source row",
+          "value": "51"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 56.55,
+        "PKR": 15840.34,
+        "AED": 207.68,
+        "GBP": 44.53
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_57",
+      "title": "Sptfy Gift Card USD 60 (US)",
+      "slug": "sptfy-gift-card-usd-60-us-52",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 52.",
+      "category": "Gift Cards",
+      "brand": "Sptfy",
+      "sku": "PB-IMP-0057",
+      "price": 78,
+      "costPrice": 78,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Sptfy Gift Card USD 60 (US)",
+      "seoDescription": "Sptfy Gift Card USD 60 (US)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Spotify_logo_without_text.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "52"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 78,
+        "PKR": 21848.74,
+        "AED": 286.45,
+        "GBP": 61.42
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_58",
+      "title": "Sptfy Gift Card EUR 60 (NL)",
+      "slug": "sptfy-gift-card-eur-60-nl-53",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 53.",
+      "category": "Gift Cards",
+      "brand": "Sptfy",
+      "sku": "PB-IMP-0058",
+      "price": 85.02,
+      "costPrice": 85.02,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "EUR"
+      ],
+      "seoTitle": "Sptfy Gift Card EUR 60 (NL)",
+      "seoDescription": "Sptfy Gift Card EUR 60 (NL)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Spotify_logo_without_text.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "EUR"
+        },
+        {
+          "key": "Source row",
+          "value": "53"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 85.02,
+        "PKR": 23815.13,
+        "AED": 312.23,
+        "GBP": 66.94
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_59",
+      "title": "Hulu Gift Card USD 30 (US)",
+      "slug": "hulu-gift-card-usd-30-us-54",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 54.",
+      "category": "Gift Cards",
+      "brand": "Hulu",
+      "sku": "PB-IMP-0059",
+      "price": 39,
+      "costPrice": 39,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Hulu Gift Card USD 30 (US)",
+      "seoDescription": "Hulu Gift Card USD 30 (US)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hulu_Logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "54"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 39,
+        "PKR": 10924.37,
+        "AED": 143.22,
+        "GBP": 30.71
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_60",
+      "title": "Hulu Gift Card USD 50 (US)",
+      "slug": "hulu-gift-card-usd-50-us-55",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 55.",
+      "category": "Gift Cards",
+      "brand": "Hulu",
+      "sku": "PB-IMP-0060",
+      "price": 65,
+      "costPrice": 65,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Hulu Gift Card USD 50 (US)",
+      "seoDescription": "Hulu Gift Card USD 50 (US)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hulu_Logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "55"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 65,
+        "PKR": 18207.28,
+        "AED": 238.71,
+        "GBP": 51.18
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_61",
+      "title": "Hulu Gift Card USD 100 (US)",
+      "slug": "hulu-gift-card-usd-100-us-56",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 56.",
+      "category": "Gift Cards",
+      "brand": "Hulu",
+      "sku": "PB-IMP-0061",
+      "price": 130,
+      "costPrice": 130,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Hulu Gift Card USD 100 (US)",
+      "seoDescription": "Hulu Gift Card USD 100 (US)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hulu_Logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "56"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 130,
+        "PKR": 36414.57,
+        "AED": 477.41,
+        "GBP": 102.36
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_62",
+      "title": "CapCut Pro Subscription (iOS, Android, PC) 1 Month — Private Account (Global)",
+      "slug": "capcut-pro-subscription-ios-android-pc-1-month-private-account-global-1",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 1.",
+      "category": "Creative Tools",
+      "brand": "CapCut",
+      "sku": "PB-IMP-0062",
+      "price": 1.43,
+      "costPrice": 1.43,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "CapCut Pro Subscription (iOS, Android, PC) 1 Month — Private Account (Global)",
+      "seoDescription": "CapCut Pro Subscription (iOS, Android, PC) 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/CapCut_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "1"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 1.43,
+        "PKR": 400.56,
+        "AED": 5.25,
+        "GBP": 1.13
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_63",
+      "title": "CapCut Pro Subscription (iOS, Android, PC) 1 Month — Private Account (Global)",
+      "slug": "capcut-pro-subscription-ios-android-pc-1-month-private-account-global-2",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 2.",
+      "category": "Creative Tools",
+      "brand": "CapCut",
+      "sku": "PB-IMP-0063",
+      "price": 3,
+      "costPrice": 3,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "CapCut Pro Subscription (iOS, Android, PC) 1 Month — Private Account (Global)",
+      "seoDescription": "CapCut Pro Subscription (iOS, Android, PC) 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/CapCut_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "2"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 3,
+        "PKR": 840.34,
+        "AED": 11.02,
+        "GBP": 2.36
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_64",
+      "title": "CapCut Pro Subscription (Browser, PC) 1 Month — Private Account (Global)",
+      "slug": "capcut-pro-subscription-browser-pc-1-month-private-account-global-3",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 3.",
+      "category": "Creative Tools",
+      "brand": "CapCut",
+      "sku": "PB-IMP-0064",
+      "price": 8.92,
+      "costPrice": 8.92,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "CapCut Pro Subscription (Browser, PC) 1 Month — Private Account (Global)",
+      "seoDescription": "CapCut Pro Subscription (Browser, PC) 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/CapCut_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "3"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 8.92,
+        "PKR": 2498.6,
+        "AED": 32.76,
+        "GBP": 7.02
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_65",
+      "title": "CapCut Team Subscription 1 Month — Private Account (Global)",
+      "slug": "capcut-team-subscription-1-month-private-account-global-4",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 4.",
+      "category": "Creative Tools",
+      "brand": "CapCut",
+      "sku": "PB-IMP-0065",
+      "price": 11.06,
+      "costPrice": 11.06,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "CapCut Team Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "CapCut Team Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/CapCut_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "4"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 11.06,
+        "PKR": 3098.04,
+        "AED": 40.62,
+        "GBP": 8.71
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_66",
+      "title": "CapCut Pro Subscription 1 Month (US)",
+      "slug": "capcut-pro-subscription-1-month-us-5",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 5.",
+      "category": "Creative Tools",
+      "brand": "CapCut",
+      "sku": "PB-IMP-0066",
+      "price": 11.7,
+      "costPrice": 11.7,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "CapCut Pro Subscription 1 Month (US)",
+      "seoDescription": "CapCut Pro Subscription 1 Month (US)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/CapCut_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "5"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 11.7,
+        "PKR": 3277.31,
+        "AED": 42.97,
+        "GBP": 9.21
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_67",
+      "title": "CapCut Pro Subscription 1 Month (US)",
+      "slug": "capcut-pro-subscription-1-month-us-6",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 6.",
+      "category": "Creative Tools",
+      "brand": "CapCut",
+      "sku": "PB-IMP-0067",
+      "price": 80.22,
+      "costPrice": 80.22,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "CapCut Pro Subscription 1 Month (US)",
+      "seoDescription": "CapCut Pro Subscription 1 Month (US)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/CapCut_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "6"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 80.22,
+        "PKR": 22470.59,
+        "AED": 294.6,
+        "GBP": 63.17
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_68",
+      "title": "CapCut Pro Subscription 1 Month (EU)",
+      "slug": "capcut-pro-subscription-1-month-eu-7",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 7.",
+      "category": "Creative Tools",
+      "brand": "CapCut",
+      "sku": "PB-IMP-0068",
+      "price": 20.79,
+      "costPrice": 20.79,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "CapCut Pro Subscription 1 Month (EU)",
+      "seoDescription": "CapCut Pro Subscription 1 Month (EU)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/CapCut_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "7"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 20.79,
+        "PKR": 5823.53,
+        "AED": 76.35,
+        "GBP": 16.37
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_69",
+      "title": "CapCut Pro Subscription 1 Month (EU)",
+      "slug": "capcut-pro-subscription-1-month-eu-8",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 8.",
+      "category": "Creative Tools",
+      "brand": "CapCut",
+      "sku": "PB-IMP-0069",
+      "price": 133.61,
+      "costPrice": 133.61,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "CapCut Pro Subscription 1 Month (EU)",
+      "seoDescription": "CapCut Pro Subscription 1 Month (EU)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/CapCut_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "8"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 133.61,
+        "PKR": 37425.77,
+        "AED": 490.67,
+        "GBP": 105.2
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_70",
+      "title": "CapCut Standard Subscription 1 Month (US)",
+      "slug": "capcut-standard-subscription-1-month-us-9",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 9.",
+      "category": "Creative Tools",
+      "brand": "CapCut",
+      "sku": "PB-IMP-0070",
+      "price": 44.47,
+      "costPrice": 44.47,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "CapCut Standard Subscription 1 Month (US)",
+      "seoDescription": "CapCut Standard Subscription 1 Month (US)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/CapCut_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "9"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 44.47,
+        "PKR": 12456.58,
+        "AED": 163.31,
+        "GBP": 35.02
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_71",
+      "title": "CapCut Standard Subscription 1 Month (EU)",
+      "slug": "capcut-standard-subscription-1-month-eu-10",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 10.",
+      "category": "Creative Tools",
+      "brand": "CapCut",
+      "sku": "PB-IMP-0071",
+      "price": 71.21,
+      "costPrice": 71.21,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "CapCut Standard Subscription 1 Month (EU)",
+      "seoDescription": "CapCut Standard Subscription 1 Month (EU)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/CapCut_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "10"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 71.21,
+        "PKR": 19946.78,
+        "AED": 261.51,
+        "GBP": 56.07
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_72",
+      "title": "CapCut Standard Subscription 1 Month (UK)",
+      "slug": "capcut-standard-subscription-1-month-uk-11",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 11.",
+      "category": "Creative Tools",
+      "brand": "CapCut",
+      "sku": "PB-IMP-0072",
+      "price": 89.05,
+      "costPrice": 89.05,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "CapCut Standard Subscription 1 Month (UK)",
+      "seoDescription": "CapCut Standard Subscription 1 Month (UK)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/CapCut_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "11"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 89.05,
+        "PKR": 24943.98,
+        "AED": 327.03,
+        "GBP": 70.12
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_73",
+      "title": "CapCut Pro Subscription 1 Month (UK)",
+      "slug": "capcut-pro-subscription-1-month-uk-12",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 12.",
+      "category": "Creative Tools",
+      "brand": "CapCut",
+      "sku": "PB-IMP-0073",
+      "price": 133.61,
+      "costPrice": 133.61,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "CapCut Pro Subscription 1 Month (UK)",
+      "seoDescription": "CapCut Pro Subscription 1 Month (UK)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/CapCut_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "12"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 133.61,
+        "PKR": 37425.77,
+        "AED": 490.67,
+        "GBP": 105.2
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_74",
+      "title": "Gmail Phone Verified Account",
+      "slug": "gmail-phone-verified-account-13",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 13.",
+      "category": "Accounts",
+      "brand": "Gmail",
+      "sku": "PB-IMP-0074",
+      "price": 0.25,
+      "costPrice": 0.25,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Gmail Phone Verified Account",
+      "seoDescription": "Gmail Phone Verified Account",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Gmail_icon_(2020).svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "13"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 0.25,
+        "PKR": 70.03,
+        "AED": 0.92,
+        "GBP": 0.2
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_75",
+      "title": "Outlook Phone Verified Account",
+      "slug": "outlook-phone-verified-account-14",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 14.",
+      "category": "Accounts",
+      "brand": "Outlook",
+      "sku": "PB-IMP-0075",
+      "price": 0.17,
+      "costPrice": 0.17,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Outlook Phone Verified Account",
+      "seoDescription": "Outlook Phone Verified Account",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft_Outlook_2013-2019_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "14"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 0.17,
+        "PKR": 47.62,
+        "AED": 0.62,
+        "GBP": 0.13
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_76",
+      "title": "Hotmail Phone Verified Account",
+      "slug": "hotmail-phone-verified-account-15",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 15.",
+      "category": "Accounts",
+      "brand": "Hotmail",
+      "sku": "PB-IMP-0076",
+      "price": 0.18,
+      "costPrice": 0.18,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Hotmail Phone Verified Account",
+      "seoDescription": "Hotmail Phone Verified Account",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Outlook.com_icon.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "15"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 0.18,
+        "PKR": 50.42,
+        "AED": 0.66,
+        "GBP": 0.14
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_77",
+      "title": "Hotmail New Account",
+      "slug": "hotmail-new-account-16",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 16.",
+      "category": "Accounts",
+      "brand": "Hotmail",
+      "sku": "PB-IMP-0077",
+      "price": 0.18,
+      "costPrice": 0.18,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Hotmail New Account",
+      "seoDescription": "Hotmail New Account",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Outlook.com_icon.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "16"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 0.18,
+        "PKR": 50.42,
+        "AED": 0.66,
+        "GBP": 0.14
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_78",
+      "title": "Mail New Account",
+      "slug": "mail-new-account-17",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 17.",
+      "category": "Accounts",
+      "brand": "Mail",
+      "sku": "PB-IMP-0078",
+      "price": 0.35,
+      "costPrice": 0.35,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Mail New Account",
+      "seoDescription": "Mail New Account",
+      "images": [],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "17"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 0.35,
+        "PKR": 98.04,
+        "AED": 1.29,
+        "GBP": 0.28
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_79",
+      "title": "Firstmail New Account",
+      "slug": "firstmail-new-account-18",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 18.",
+      "category": "Accounts",
+      "brand": "Firstmail",
+      "sku": "PB-IMP-0079",
+      "price": 0.09,
+      "costPrice": 0.09,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Firstmail New Account",
+      "seoDescription": "Firstmail New Account",
+      "images": [],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "18"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 0.09,
+        "PKR": 25.21,
+        "AED": 0.33,
+        "GBP": 0.07
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_80",
+      "title": "GMX Email New Account",
+      "slug": "gmx-email-new-account-19",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 19.",
+      "category": "Accounts",
+      "brand": "GMX",
+      "sku": "PB-IMP-0080",
+      "price": 0.81,
+      "costPrice": 0.81,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "GMX Email New Account",
+      "seoDescription": "GMX Email New Account",
+      "images": [],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "19"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 0.81,
+        "PKR": 226.89,
+        "AED": 2.97,
+        "GBP": 0.64
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_81",
+      "title": "GMX Email 1 Month+ Account",
+      "slug": "gmx-email-1-month-account-20",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 20.",
+      "category": "Accounts",
+      "brand": "GMX",
+      "sku": "PB-IMP-0081",
+      "price": 1.6,
+      "costPrice": 1.6,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "GMX Email 1 Month+ Account",
+      "seoDescription": "GMX Email 1 Month+ Account",
+      "images": [],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "20"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 1.6,
+        "PKR": 448.18,
+        "AED": 5.88,
+        "GBP": 1.26
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_82",
+      "title": "Rambler Mail New Account",
+      "slug": "rambler-mail-new-account-21",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 21.",
+      "category": "Accounts",
+      "brand": "Rambler",
+      "sku": "PB-IMP-0082",
+      "price": 0.18,
+      "costPrice": 0.18,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Rambler Mail New Account",
+      "seoDescription": "Rambler Mail New Account",
+      "images": [],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "21"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 0.18,
+        "PKR": 50.42,
+        "AED": 0.66,
+        "GBP": 0.14
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_83",
+      "title": "Offlive New Account",
+      "slug": "offlive-new-account-22",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 22.",
+      "category": "Accounts",
+      "brand": "Offlive",
+      "sku": "PB-IMP-0083",
+      "price": 0,
+      "costPrice": 0,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Offlive New Account",
+      "seoDescription": "Offlive New Account",
+      "images": [],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "22"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {},
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_84",
+      "title": "Google AI Pro 5TB + Gemini Advanced Subscription 1 Month — Private Account (Global)",
+      "slug": "google-ai-pro-5tb-gemini-advanced-subscription-1-month-private-account-global-23",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 23.",
+      "category": "Accounts",
+      "brand": "Google",
+      "sku": "PB-IMP-0084",
+      "price": 8.92,
+      "costPrice": 8.92,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Google AI Pro 5TB + Gemini Advanced Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "Google AI Pro 5TB + Gemini Advanced Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Google_%22G%22_Logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "23"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 8.92,
+        "PKR": 2498.6,
+        "AED": 32.76,
+        "GBP": 7.02
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_85",
+      "title": "Google AI Pro Subscription 1 Month — Shared Account (Global)",
+      "slug": "google-ai-pro-subscription-1-month-shared-account-global-24",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 24.",
+      "category": "Accounts",
+      "brand": "Google",
+      "sku": "PB-IMP-0085",
+      "price": 9.31,
+      "costPrice": 9.31,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Google AI Pro Subscription 1 Month — Shared Account (Global)",
+      "seoDescription": "Google AI Pro Subscription 1 Month — Shared Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Google_%22G%22_Logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "24"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 9.31,
+        "PKR": 2607.84,
+        "AED": 34.19,
+        "GBP": 7.33
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_86",
+      "title": "Google AI Ultra Subscription 1 Month — Shared Account (Global)",
+      "slug": "google-ai-ultra-subscription-1-month-shared-account-global-25",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 25.",
+      "category": "Accounts",
+      "brand": "Google",
+      "sku": "PB-IMP-0086",
+      "price": 0,
+      "costPrice": 0,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Google AI Ultra Subscription 1 Month — Shared Account (Global)",
+      "seoDescription": "Google AI Ultra Subscription 1 Month — Shared Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Google_%22G%22_Logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "25"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {},
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_87",
+      "title": "Google AI Ultra Subscription 1 Month — Private Account (Global)",
+      "slug": "google-ai-ultra-subscription-1-month-private-account-global-26",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 26.",
+      "category": "Accounts",
+      "brand": "Google",
+      "sku": "PB-IMP-0087",
+      "price": 0,
+      "costPrice": 0,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Google AI Ultra Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "Google AI Ultra Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Google_%22G%22_Logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "26"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {},
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_88",
+      "title": "Google AI Ultra Subscription 30TB 1 Month — Private Account (Global)",
+      "slug": "google-ai-ultra-subscription-30tb-1-month-private-account-global-27",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 27.",
+      "category": "Accounts",
+      "brand": "Google",
+      "sku": "PB-IMP-0088",
+      "price": 0,
+      "costPrice": 0,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Google AI Ultra Subscription 30TB 1 Month — Private Account (Global)",
+      "seoDescription": "Google AI Ultra Subscription 30TB 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Google_%22G%22_Logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "27"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {},
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_89",
+      "title": "Google Storage 5 TB Subscription 1 Month — Activation Link (Global)",
+      "slug": "google-storage-5-tb-subscription-1-month-activation-link-global-28",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 28.",
+      "category": "Digital Products",
+      "brand": "Google",
+      "sku": "PB-IMP-0089",
+      "price": 4.46,
+      "costPrice": 4.46,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Google Storage 5 TB Subscription 1 Month — Activation Link (Global)",
+      "seoDescription": "Google Storage 5 TB Subscription 1 Month — Activation Link (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Google_%22G%22_Logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "28"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 4.46,
+        "PKR": 1249.3,
+        "AED": 16.38,
+        "GBP": 3.51
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_90",
+      "title": "Cursor AI Pro Subscription 1 Month — Private Account (Global)",
+      "slug": "cursor-ai-pro-subscription-1-month-private-account-global-34",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 34.",
+      "category": "Accounts",
+      "brand": "Cursor",
+      "sku": "PB-IMP-0090",
+      "price": 31.2,
+      "costPrice": 31.2,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Cursor AI Pro Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "Cursor AI Pro Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Cursor_Logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "34"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 31.2,
+        "PKR": 8739.5,
+        "AED": 114.58,
+        "GBP": 24.57
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_91",
+      "title": "Cursor AI Pro Subscription 1 Month — Private Account (Global)",
+      "slug": "cursor-ai-pro-subscription-1-month-private-account-global-35",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 35.",
+      "category": "Accounts",
+      "brand": "Cursor",
+      "sku": "PB-IMP-0091",
+      "price": 30.98,
+      "costPrice": 30.98,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Cursor AI Pro Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "Cursor AI Pro Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Cursor_Logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "35"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 30.98,
+        "PKR": 8677.87,
+        "AED": 113.77,
+        "GBP": 24.39
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_92",
+      "title": "Cursor AI Pro+ Plan Subscription 1 Month — Private Account (Global)",
+      "slug": "cursor-ai-pro-plan-subscription-1-month-private-account-global-36",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 36.",
+      "category": "Accounts",
+      "brand": "Cursor",
+      "sku": "PB-IMP-0092",
+      "price": 436.77,
+      "costPrice": 436.77,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Cursor AI Pro+ Plan Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "Cursor AI Pro+ Plan Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Cursor_Logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "36"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 436.77,
+        "PKR": 122344.54,
+        "AED": 1604,
+        "GBP": 343.91
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_93",
+      "title": "Cursor AI Ultra Plan Subscription 1 Month — Private Account (Global)",
+      "slug": "cursor-ai-ultra-plan-subscription-1-month-private-account-global-37",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 37.",
+      "category": "Accounts",
+      "brand": "Cursor",
+      "sku": "PB-IMP-0093",
+      "price": 1069.64,
+      "costPrice": 1069.64,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Cursor AI Ultra Plan Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "Cursor AI Ultra Plan Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Cursor_Logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "37"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 1069.64,
+        "PKR": 299619.05,
+        "AED": 3928.17,
+        "GBP": 842.24
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_94",
+      "title": "Claude Pro Subscription 1 Month — Shared Account (Global)",
+      "slug": "claude-pro-subscription-1-month-shared-account-global-38",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 38.",
+      "category": "Accounts",
+      "brand": "Claude",
+      "sku": "PB-IMP-0094",
+      "price": 7.61,
+      "costPrice": 7.61,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Claude Pro Subscription 1 Month — Shared Account (Global)",
+      "seoDescription": "Claude Pro Subscription 1 Month — Shared Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_AI_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "38"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 7.61,
+        "PKR": 2131.65,
+        "AED": 27.95,
+        "GBP": 5.99
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_95",
+      "title": "Claude Pro Subscription 1 Month — Shared Account (Global)",
+      "slug": "claude-pro-subscription-1-month-shared-account-global-39",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 39.",
+      "category": "Accounts",
+      "brand": "Claude",
+      "sku": "PB-IMP-0095",
+      "price": 12.99,
+      "costPrice": 12.99,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Claude Pro Subscription 1 Month — Shared Account (Global)",
+      "seoDescription": "Claude Pro Subscription 1 Month — Shared Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_AI_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "39"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 12.99,
+        "PKR": 3638.66,
+        "AED": 47.7,
+        "GBP": 10.23
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_96",
+      "title": "Claude Pro Subscription 1 Month — Private Account (Global)",
+      "slug": "claude-pro-subscription-1-month-private-account-global-40",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 40.",
+      "category": "Accounts",
+      "brand": "Claude",
+      "sku": "PB-IMP-0096",
+      "price": 157.17,
+      "costPrice": 157.17,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Claude Pro Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "Claude Pro Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_AI_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "40"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 157.17,
+        "PKR": 44025.21,
+        "AED": 577.19,
+        "GBP": 123.76
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_97",
+      "title": "Claude Pro Subscription 1 Month — Private Account (Global)",
+      "slug": "claude-pro-subscription-1-month-private-account-global-41",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 41.",
+      "category": "Accounts",
+      "brand": "Claude",
+      "sku": "PB-IMP-0097",
+      "price": 204.92,
+      "costPrice": 204.92,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Claude Pro Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "Claude Pro Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_AI_logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "41"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 204.92,
+        "PKR": 57400.56,
+        "AED": 752.55,
+        "GBP": 161.35
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_98",
+      "title": "Grok SuperGrok Subscription 1 Month — Private Account (Global)",
+      "slug": "grok-supergrok-subscription-1-month-private-account-global-42",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 42.",
+      "category": "Accounts",
+      "brand": "Grok",
+      "sku": "PB-IMP-0098",
+      "price": 9.75,
+      "costPrice": 9.75,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Grok SuperGrok Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "Grok SuperGrok Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Grok-logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "42"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 9.75,
+        "PKR": 2731.09,
+        "AED": 35.81,
+        "GBP": 7.68
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_99",
+      "title": "Grok SuperGrok Subscription 1 Month — Private Account (Global)",
+      "slug": "grok-supergrok-subscription-1-month-private-account-global-43",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 43.",
+      "category": "Accounts",
+      "brand": "Grok",
+      "sku": "PB-IMP-0099",
+      "price": 23.39,
+      "costPrice": 23.39,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Grok SuperGrok Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "Grok SuperGrok Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Grok-logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "43"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 23.39,
+        "PKR": 6551.82,
+        "AED": 85.9,
+        "GBP": 18.42
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_100",
+      "title": "Grok SuperGrok Subscription 1 Month — Private Account (Global)",
+      "slug": "grok-supergrok-subscription-1-month-private-account-global-44",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 44.",
+      "category": "Accounts",
+      "brand": "Grok",
+      "sku": "PB-IMP-0100",
+      "price": 27.3,
+      "costPrice": 27.3,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Grok SuperGrok Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "Grok SuperGrok Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Grok-logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "44"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 27.3,
+        "PKR": 7647.06,
+        "AED": 100.26,
+        "GBP": 21.5
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_101",
+      "title": "Grok SuperGrok Subscription 1 Month — Private Account (Global)",
+      "slug": "grok-supergrok-subscription-1-month-private-account-global-45",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 45.",
+      "category": "Accounts",
+      "brand": "Grok",
+      "sku": "PB-IMP-0101",
+      "price": 36.39,
+      "costPrice": 36.39,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Grok SuperGrok Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "Grok SuperGrok Subscription 1 Month — Private Account (Global)",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Grok-logo.svg"
+      ],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "45"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 36.39,
+        "PKR": 10193.28,
+        "AED": 133.64,
+        "GBP": 28.65
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_102",
+      "title": "Lovable AI Pro Subscription 1 Month — Private Account (Global)",
+      "slug": "lovable-ai-pro-subscription-1-month-private-account-global-46",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 46.",
+      "category": "Accounts",
+      "brand": "Lovable",
+      "sku": "PB-IMP-0102",
+      "price": 8.92,
+      "costPrice": 8.92,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Lovable AI Pro Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "Lovable AI Pro Subscription 1 Month — Private Account (Global)",
+      "images": [],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "46"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {
+        "USD": 8.92,
+        "PKR": 2498.6,
+        "AED": 32.76,
+        "GBP": 7.02
+      },
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_103",
+      "title": "Leonardo AI 1 Month Account",
+      "slug": "leonardo-ai-1-month-account-47",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 47.",
+      "category": "Accounts",
+      "brand": "Leonardo",
+      "sku": "PB-IMP-0103",
+      "price": 0,
+      "costPrice": 0,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Leonardo AI 1 Month Account",
+      "seoDescription": "Leonardo AI 1 Month Account",
+      "images": [],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "47"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {},
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_104",
+      "title": "HeyGen Team Plan Subscription 1 Month — Shared Account (Global)",
+      "slug": "heygen-team-plan-subscription-1-month-shared-account-global-48",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 48.",
+      "category": "Accounts",
+      "brand": "HeyGen",
+      "sku": "PB-IMP-0104",
+      "price": 0,
+      "costPrice": 0,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "HeyGen Team Plan Subscription 1 Month — Shared Account (Global)",
+      "seoDescription": "HeyGen Team Plan Subscription 1 Month — Shared Account (Global)",
+      "images": [],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "48"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {},
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_105",
+      "title": "OpenArt AI Wonder Subscription 1 Month — Private Account (Global)",
+      "slug": "openart-ai-wonder-subscription-1-month-private-account-global-49",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 49.",
+      "category": "Accounts",
+      "brand": "OpenArt",
+      "sku": "PB-IMP-0105",
+      "price": 0,
+      "costPrice": 0,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "OpenArt AI Wonder Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "OpenArt AI Wonder Subscription 1 Month — Private Account (Global)",
+      "images": [],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "49"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {},
+      "source": "supplied-csv-attachments"
+    },
+    {
+      "id": "prod_import_106",
+      "title": "Replit Core Subscription 1 Month — Private Account (Global)",
+      "slug": "replit-core-subscription-1-month-private-account-global-50",
+      "description": "Product listing supplied by PlayBeat catalog import. Source row 50.",
+      "category": "Accounts",
+      "brand": "Replit",
+      "sku": "PB-IMP-0106",
+      "price": 0,
+      "costPrice": 0,
+      "stock": 0,
+      "availability": "out_of_stock",
+      "status": "draft",
+      "tags": [
+        "Imported",
+        "USD"
+      ],
+      "seoTitle": "Replit Core Subscription 1 Month — Private Account (Global)",
+      "seoDescription": "Replit Core Subscription 1 Month — Private Account (Global)",
+      "images": [],
+      "variants": [],
+      "customFields": [
+        {
+          "key": "Source currency",
+          "value": "USD"
+        },
+        {
+          "key": "Source row",
+          "value": "50"
+        }
+      ],
+      "isDigital": true,
+      "createdAt": "2026-08-25T02:52:01.149Z",
+      "updatedAt": "2026-08-25T02:52:01.149Z",
+      "currency": "USD",
+      "prices": {},
+      "source": "supplied-csv-attachments"
+    }
+  ],
+  "licenses": [],
+  "orders": [],
+  "subscriptions": [],
+  "coupons": [],
+  "tickets": [],
+  "iptvServers": [],
+  "woocommerceConfig": {
+    "storeUrl": "",
+    "consumerKey": "",
+    "consumerSecret": "",
+    "status": "disconnected",
+    "autoSync": false,
+    "syncIntervalHours": 6,
+    "lastSyncAt": "",
+    "productsCount": 0,
+    "ordersCount": 0
+  },
+  "woocommerceLogs": [],
+  "socialPosts": [],
+  "tiktokLeads": [],
+  "campaigns": [],
+  "ledger": [],
+  "gateways": [],
+  "paymentProofs": [],
+  "auditLogs": [],
+  "superAgents": [],
+  "cmsConfig": {
+    "branding": {
+      "storeName": "PLAYBEAT",
+      "logoHeight": 38,
+      "logoType": "preset_chrome"
+    },
+    "homepageSections": [],
+    "theme": {
+      "primaryColor": "#2563eb",
+      "accentColor": "#8b5cf6",
+      "fontHeading": "Inter",
+      "fontBody": "Inter",
+      "borderRadius": "0.75rem",
+      "layoutStyle": "modern",
+      "darkCanvas": true
+    },
+    "navigation": [],
+    "footer": {
+      "copyright": "",
+      "tagline": "",
+      "links": [],
+      "social": {}
+    },
+    "announcementBar": {
+      "text": "",
+      "link": "",
+      "enabled": false,
+      "bgColor": "#111827",
+      "textColor": "#ffffff"
+    },
+    "revisions": [],
+    "isDraftModified": false
+  },
+  "notifications": [],
+  "reviews": [],
+  "wishlists": []
+}

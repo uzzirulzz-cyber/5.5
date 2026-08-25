@@ -148,11 +148,11 @@ export const Header: React.FC<HeaderProps> = ({
   const currentInfo = moduleTitles[currentModule] || { title: 'Admin Panel', category: 'Administration' };
 
   return (
-    <header className="sticky top-0 z-30 flex h-16 w-full items-center justify-between border-b border-[#1F1F23] bg-[#121216] px-6 lg:px-8 text-[#F3F4F6]">
+    <header className="sticky top-0 z-30 flex h-[62px] w-full items-center justify-between border-b border-[#172746] bg-[#030916]/95 px-4 lg:px-5 text-[#F3F4F6] backdrop-blur">
       {/* Module Title / Breadcrumbs */}
       <div className="flex items-center gap-3">
         <div className="hidden sm:flex items-center gap-2 text-xs text-[#9CA3AF] font-medium">
-          <span>PlayBeat</span>
+            <span className="text-blue-300">PlayBeat</span>
           <span className="text-[#4B5563]">/</span>
           <span className="text-[#9CA3AF]">{currentInfo.category}</span>
           <span className="text-[#4B5563]">/</span>
@@ -168,14 +168,14 @@ export const Header: React.FC<HeaderProps> = ({
             <input
               id="input_global_search"
               type="text"
-              placeholder="Global search: customers, orders, license keys..."
+              placeholder="Search anything..."
               value={searchQuery}
               onChange={e => {
                 setSearchQuery(e.target.value);
                 setShowSearchDropdown(true);
               }}
               onFocus={() => setShowSearchDropdown(true)}
-              className="w-full bg-[#0A0A0C] border border-[#1F1F23] rounded-lg py-2 pl-10 pr-8 text-xs focus:outline-none focus:border-blue-500 transition-all text-[#D1D5DB] placeholder-[#4B5563]"
+              className="w-full bg-[#071226] border border-[#294263] rounded-lg py-2 pl-10 pr-8 text-xs focus:outline-none focus:border-blue-500 transition-all text-[#D1D5DB] placeholder-[#6c7d9a]"
             />
             {searchQuery && (
               <button
@@ -254,21 +254,15 @@ export const Header: React.FC<HeaderProps> = ({
           <button
             id="btn_view_live_storefront"
             onClick={onSwitchToStorefront}
-            className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white text-xs font-bold shadow-md shadow-blue-500/20 transition-all hover:scale-105"
+            className="flex items-center gap-1.5 px-5 py-2 rounded-full bg-gradient-to-r from-[#ffd21a] to-[#ffb900] hover:from-[#ffe25a] hover:to-[#ffd21a] text-[#111827] text-xs font-bold shadow-[0_0_20px_rgba(255,197,0,.35)] transition-all hover:scale-105"
             title="Open Live Customer Storefront"
           >
-            <Sparkles className="w-3.5 h-3.5" />
-            <span className="hidden sm:inline">Customer Storefront</span>
+            <span className="hidden sm:inline">Storefront</span>
             <ExternalLink className="w-3 h-3 ml-0.5" />
           </button>
         )}
 
         {/* Top Live Revenue Pill */}
-        <div className="hidden sm:flex items-center gap-2 bg-[#0A0A0C] px-3 py-1.5 rounded-full border border-[#1F1F23]">
-          <span className="w-2 h-2 rounded-full bg-blue-500"></span>
-          <span className="text-[11px] font-bold text-blue-400 tracking-tight">REVENUE: $182,491.00</span>
-        </div>
-
         {/* Real-time SSE indicator */}
         <div
           title={sseConnected ? 'Real-time WebSocket/SSE connected' : 'Connecting to live events...'}

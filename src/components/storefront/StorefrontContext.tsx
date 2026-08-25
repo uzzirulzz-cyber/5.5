@@ -66,7 +66,8 @@ export const StorefrontProvider: React.FC<{
   const [appliedCoupon, setAppliedCoupon] = useState<Coupon | null>(null);
   const [couponDiscountUsd, setCouponDiscountUsd] = useState<number>(0);
 
-  const usdToPkrRate = 280;
+  const currencyRates: Record<Currency, number> = { PKR: 280, USD: 1, AED: 3.6725, GBP: 0.79 };
+  const usdToPkrRate = currencyRates.PKR;
 
   // Cart state with localStorage
   const [cart, setCart] = useState<CartItem[]>(() => {
@@ -82,7 +83,7 @@ export const StorefrontProvider: React.FC<{
   const [wishlistIds, setWishlistIds] = useState<string[]>(() => {
     try {
       const saved = localStorage.getItem('pb_wishlist');
-      return saved ? JSON.parse(saved) : ['prod_projector_laser', 'prod_ai_superprompt'];
+      return saved ? JSON.parse(saved) : [];
     } catch {
       return [];
     }
@@ -119,11 +120,9 @@ export const StorefrontProvider: React.FC<{
   }, [customer]);
 
   const formatPrice = (amountInUsd: number) => {
-    if (currency === 'PKR') {
-      const pkr = Math.round(amountInUsd * usdToPkrRate);
-      return `Rs ${pkr.toLocaleString()}`;
-    }
-    return `$${amountInUsd.toFixed(2)}`;
+    const amount = amountInUsd * currencyRates[currency];
+    const symbols: Record<Currency, string> = { PKR: 'Rs ', USD: '$', AED: 'AED ', GBP: '£' };
+    return `${symbols[currency]}${amount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
   };
 
   const addToCart = (product: Product, variant?: ProductVariant, quantity = 1) => {

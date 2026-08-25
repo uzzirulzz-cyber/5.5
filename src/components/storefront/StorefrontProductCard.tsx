@@ -67,11 +67,12 @@ export const StorefrontProductCard: React.FC<StorefrontProductCardProps> = ({ pr
       {/* 1. IMAGE CONTAINER */}
       <div className="relative aspect-[4/3] bg-slate-950 overflow-hidden">
         <img
-          src={product.images?.[0] || 'https://images.unsplash.com/photo-1593784991095-a205069470b6?w=600'}
+          src={product.images?.[0] || undefined}
           alt={product.title}
           className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
           loading="lazy"
         />
+        {!product.images?.[0] && <div className="flex h-full items-center justify-center text-xs text-slate-500">No image configured</div>}
         <div className="absolute inset-0 bg-gradient-to-t from-[#0b101d] via-transparent to-transparent opacity-80" />
 
         {/* Top Badges */}

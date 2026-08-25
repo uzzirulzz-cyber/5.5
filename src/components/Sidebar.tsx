@@ -26,6 +26,7 @@ import {
   ChevronRight,
 } from 'lucide-react';
 import { NavModule } from '../types.ts';
+import { PlayBeatBrandLogo } from './common/PlayBeatBrandLogo.tsx';
 
 interface SidebarProps {
   currentModule: NavModule;
@@ -153,16 +154,14 @@ export const Sidebar: React.FC<SidebarProps> = ({
   return (
     <aside
       id="sidebar_nav"
-      className={`relative flex flex-col border-r border-[#1F1F23] bg-[#121216] text-[#F3F4F6] transition-all duration-300 select-none ${
-        collapsed ? 'w-20' : 'w-60'
+      className={`relative flex flex-col border-r border-[#172746] bg-[#040a18] text-[#F3F4F6] transition-all duration-300 select-none ${
+        collapsed ? 'w-20' : 'w-[194px]'
       }`}
     >
       {/* Brand Header */}
-      <div className="flex h-16 items-center justify-between border-b border-[#1F1F23] px-4">
+      <div className="flex h-[70px] items-center justify-between border-b border-[#172746] px-3">
         <div className="flex items-center gap-3 overflow-hidden">
-          <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-blue-600 text-white font-bold tracking-tight shadow-md shadow-blue-600/20">
-            P
-          </div>
+          <PlayBeatBrandLogo customHeight={collapsed ? 34 : 47} showDomain={false} variant={collapsed ? 'icon-only' : 'full'} />
           {!collapsed && (
             <div className="flex items-center truncate">
               <span className="font-bold tracking-tight text-white text-lg">PlayBeat</span>
@@ -174,7 +173,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
         <button
           id="btn_toggle_sidebar"
           onClick={onToggleCollapse}
-          className="rounded-md p-1.5 text-[#9CA3AF] hover:bg-[#1C1C22] hover:text-white transition-colors"
+          className="rounded-md p-1.5 text-[#71809e] hover:bg-[#10203c] hover:text-white transition-colors"
           title={collapsed ? 'Expand Sidebar' : 'Collapse Sidebar'}
         >
           {collapsed ? <ChevronRight className="h-4 w-4" /> : <ChevronLeft className="h-4 w-4" />}
@@ -182,11 +181,11 @@ export const Sidebar: React.FC<SidebarProps> = ({
       </div>
 
       {/* Navigation List */}
-      <div className="flex-1 overflow-y-auto px-3 py-3 space-y-4 custom-scrollbar">
+      <div className="flex-1 overflow-y-auto px-2 py-3 space-y-3 custom-scrollbar">
         {groups.map((group, gIdx) => (
           <div key={gIdx} className="space-y-1">
             {!collapsed ? (
-              <div className="px-2 pt-2 pb-1 text-[10px] uppercase tracking-widest text-[#4B5563] font-semibold">
+              <div className="px-2 pt-2 pb-1 text-[9px] uppercase tracking-wider text-[#5d7195] font-semibold">
                 {group.label}
               </div>
             ) : (
@@ -205,13 +204,13 @@ export const Sidebar: React.FC<SidebarProps> = ({
                   title={collapsed ? item.label : undefined}
                   className={`group relative flex w-full items-center gap-3 rounded-md px-3 py-2 text-sm transition-colors ${
                     isActive
-                      ? 'bg-blue-600/10 text-blue-400 font-medium border border-blue-600/20 shadow-sm'
-                      : 'text-[#9CA3AF] hover:bg-[#1C1C22] hover:text-[#F3F4F6]'
+                      ? 'bg-gradient-to-r from-[#125eea] to-[#1748c4] text-white font-semibold border border-[#3887ff] shadow-[0_0_18px_rgba(30,111,255,.35)]'
+                      : 'text-[#aab8d0] hover:bg-[#0d1a31] hover:text-[#F3F4F6]'
                   }`}
                 >
                   <Icon
                     className={`h-4 w-4 shrink-0 transition-transform group-hover:scale-105 ${
-                      isActive ? 'text-blue-400' : 'text-[#9CA3AF] group-hover:text-[#F3F4F6]'
+                      isActive ? 'text-white' : 'text-[#8fa1c0] group-hover:text-[#F3F4F6]'
                     }`}
                   />
                   {!collapsed && <span className="truncate flex-1 text-left">{item.label}</span>}

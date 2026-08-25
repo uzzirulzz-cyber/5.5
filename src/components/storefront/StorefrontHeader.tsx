@@ -357,6 +357,11 @@ export const StorefrontHeader: React.FC<StorefrontHeaderProps> = ({ products, cm
                   <span>USD ($)</span>
                   {currency === 'USD' && <Check className="w-3.5 h-3.5" />}
                 </button>
+                  {(['AED', 'GBP'] as const).map(option => (
+                    <button key={option} onClick={() => { setCurrency(option); setIsCurrencyMenuOpen(false); }} className={`w-full px-3 py-2 text-left text-xs flex items-center justify-between ${currency === option ? 'bg-blue-600 text-white font-bold' : 'text-slate-300 hover:bg-slate-800'}`}>
+                      {option}{currency === option && <Check className="w-3.5 h-3.5" />}
+                    </button>
+                  ))}
               </div>
             )}
           </div>

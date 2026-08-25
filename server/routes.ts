@@ -1,5 +1,5 @@
 import { Router, Request, Response } from 'express';
-import { db, Product, Order, LicenseKey, Coupon, Subscription, TikTokLead, SocialPost, Campaign, LedgerEntry, PaymentProof, SupportTicket, IptvServer, SuperAgent, Customer, CustomerReview, WishlistRecord } from './db.ts';
+import { db, Product, Order, LicenseKey, Coupon, Subscription, TikTokLead, SocialPost, Campaign, LedgerEntry, PaymentProof, SupportTicket, IptvServer, SuperAgent, Customer, CustomerReview, WishlistRecord, verifyPassword } from './db.ts';
 import { IpRule, RoleDefinition, StaffAgent, Affiliate } from '../src/types.ts';
 
 export const apiRouter = Router();
@@ -40,7 +40,7 @@ apiRouter.post('/auth/login', (req: Request, res: Response) => {
   const { email, password, otp } = req.body;
   const user = db.getDb().adminUsers.find(u => u.email.toLowerCase() === (email || '').toLowerCase());
   
-  if (!user) {
+  if (!user || !password || !verifyPassword(password, user.passwordHash)) {
     return res.status(401).json({ error: 'Invalid administrator credentials.' });
   }
 

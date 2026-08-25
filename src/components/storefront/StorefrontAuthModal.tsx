@@ -7,7 +7,6 @@ import {
   Globe,
   Lock,
   ArrowRight,
-  Sparkles,
   CheckCircle,
   AlertCircle
 } from 'lucide-react';
@@ -71,32 +70,6 @@ export const StorefrontAuthModal: React.FC = () => {
       }
     } catch (err: any) {
       setError(err.message || 'Failed to create account.');
-    } finally {
-      setLoading(false);
-    }
-  };
-
-  // Demo accounts for instant 1-click testing
-  const demoAccounts = [
-    { name: 'David Miller', email: 'david.miller@gmail.com', role: 'US VIP Customer' },
-    { name: 'Fatima Al-Sayed', email: 'fatima.sayed@hotmail.com', role: 'Gulf IPTV Reseller' },
-    { name: 'Tariq Mehmood', email: 'tariq.m88@gmail.com', role: 'JazzCash Member' },
-  ];
-
-  const handleDemoLogin = async (demoEmail: string) => {
-    setLoading(true);
-    setError(null);
-    try {
-      const res = await apiFetch('/api/storefront/auth/login', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: demoEmail }),
-      });
-      if (res.customer) {
-        loginCustomer(res.customer);
-      }
-    } catch (err: any) {
-      setError(err.message || 'Demo login failed');
     } finally {
       setLoading(false);
     }
@@ -261,30 +234,6 @@ export const StorefrontAuthModal: React.FC = () => {
           </form>
         )}
 
-        {/* 1-CLICK DEMO ACCOUNTS FOR INSTANT TESTING */}
-        <div className="mt-6 pt-4 border-t border-slate-800">
-          <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2 text-center flex items-center justify-center gap-1">
-            <Sparkles className="w-3 h-3 text-amber-400" />
-            Instant 1-Click Demo Profiles:
-          </p>
-          <div className="space-y-1.5">
-            {demoAccounts.map(demo => (
-              <button
-                key={demo.email}
-                onClick={() => handleDemoLogin(demo.email)}
-                className="w-full p-2 bg-slate-900/80 hover:bg-slate-800 border border-slate-800 hover:border-blue-500/40 rounded-xl text-left flex items-center justify-between text-xs transition-colors"
-              >
-                <div>
-                  <p className="font-bold text-white text-xs">{demo.name}</p>
-                  <p className="text-[10px] text-slate-400">{demo.email}</p>
-                </div>
-                <span className="text-[10px] px-2 py-0.5 rounded bg-blue-500/10 text-blue-400 border border-blue-500/20 font-semibold">
-                  {demo.role}
-                </span>
-              </button>
-            ))}
-          </div>
-        </div>
       </div>
     </div>
   );

@@ -5,6 +5,7 @@ import { InvoiceModal } from './components/InvoiceModal.tsx';
 import { NavModule, AdminUser, NotificationItem, Order, Product, CMSConfig } from './types.ts';
 import { apiFetch } from './lib/api.ts';
 import { StorefrontApp } from './components/storefront/StorefrontApp.tsx';
+import { AdminLogin } from './components/AdminLogin.tsx';
 
 // Views
 import { DashboardView } from './components/views/DashboardView.tsx';
@@ -30,47 +31,14 @@ import { SecurityAuditView } from './components/views/SecurityAuditView.tsx';
 import { RBACPermissionsView } from './components/views/RBACPermissionsView.tsx';
 import { AffiliatesView } from './components/views/AffiliatesView.tsx';
 
-const defaultUsers: AdminUser[] = [
-  {
-    id: 'usr_admin_1',
-    name: 'Alexander Sterling',
-    email: 'alexander@playbeat.tv',
-    role: 'super_admin',
-    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80',
-    twoFactorEnabled: true,
-    status: 'active',
-    lastLogin: '2026-08-24T18:00:00Z',
-  },
-  {
-    id: 'usr_sales_1',
-    name: 'Marcus Vance',
-    email: 'marcus.v@playbeat.tv',
-    role: 'sales_rep',
-    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80',
-    twoFactorEnabled: true,
-    status: 'active',
-    lastLogin: '2026-08-24T17:30:00Z',
-  },
-  {
-    id: 'usr_tech_1',
-    name: 'Elena Rostova',
-    email: 'elena.tech@playbeat.tv',
-    role: 'moderator',
-    avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80',
-    twoFactorEnabled: true,
-    status: 'active',
-    lastLogin: '2026-08-24T16:45:00Z',
-  },
-];
-
 export default function App() {
   const [appMode, setAppMode] = useState<'storefront' | 'admin'>('storefront');
   const [products, setProducts] = useState<Product[]>([]);
   const [cmsConfig, setCmsConfig] = useState<CMSConfig | undefined>(undefined);
   const [currentModule, setCurrentModule] = useState<NavModule>('dashboard');
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
-  const [currentUser, setCurrentUser] = useState<AdminUser>(defaultUsers[0]);
-  const [allUsers] = useState<AdminUser[]>(defaultUsers);
+  const [currentUser, setCurrentUser] = useState<AdminUser | null>(null);
+  const [allUsers] = useState<AdminUser[]>([]);
   const [notifications, setNotifications] = useState<NotificationItem[]>([]);
   const [sseConnected, setSseConnected] = useState(false);
   const [selectedInvoiceOrder, setSelectedInvoiceOrder] = useState<Order | null>(null);
@@ -230,8 +198,12 @@ export default function App() {
     );
   }
 
+  if (!currentUser) {
+    return <AdminLogin onAuthenticated={setCurrentUser} onCancel={() => setAppMode('storefront')} />;
+  }
+
   return (
-    <div className="flex h-screen w-full bg-[#0A0A0C] text-[#F3F4F6] font-sans antialiased overflow-hidden selection:bg-blue-600 selection:text-white">
+    <div className="flex h-screen w-full bg-[#020817] text-[#F3F4F6] font-sans antialiased overflow-hidden selection:bg-blue-600 selection:text-white">
       {/* Sidebar Navigation */}
       <Sidebar
         currentModule={currentModule}
@@ -242,7 +214,7 @@ export default function App() {
       />
 
       {/* Main Content Area */}
-      <div className="flex flex-1 flex-col overflow-hidden bg-[#0A0A0C]">
+      <div className="flex flex-1 flex-col overflow-hidden bg-transparent">
         {/* Global Navigation Header */}
         <Header
           currentModule={currentModule}
@@ -257,8 +229,8 @@ export default function App() {
         />
 
         {/* Dynamic Viewport */}
-        <main className="flex-1 overflow-y-auto p-4 sm:p-6 lg:p-8 custom-scrollbar">
-          <div className="mx-auto max-w-7xl">
+        <main className="flex-1 overflow-y-auto p-3 sm:p-4 lg:p-5 custom-scrollbar">
+          <div className="mx-auto max-w-[1180px]">
             {renderModuleView()}
           </div>
         </main>
