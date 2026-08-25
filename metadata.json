@@ -1,0 +1,6 @@
+{
+  "name": "PlayBeat Super Admin Dashboard",
+  "description": "Full-stack PlayBeat Digital customer storefront and Super Admin commerce platform with real-time digital license dispatch, IPTV subscriptions, smart projectors, cart & checkout, customer license vault, and automated fulfillment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
